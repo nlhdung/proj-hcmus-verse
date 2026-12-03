@@ -6,7 +6,9 @@ Khuôn viên Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM (cơ sở 
 - học C++ theo khoá học 11 chương: mỗi người một đề riêng ở các bảng bài, code được chấm tự động;
 - nhặt vật phẩm năng lượng quanh trường, trả lời câu hỏi ôn tập theo chương và theo ngành của khoa;
 - làm nhiệm vụ hằng ngày, hằng tuần, nhận điểm, kinh nghiệm, thành tựu;
-- đọc đề thi cũ của các khoa và hỏi trợ lý giải đề ngay trong game.
+- đọc đề thi cũ của các khoa và hỏi trợ lý giải đề ngay trong game;
+- làm bài kiểm tra C/C++ ở **[Phòng thi](https://ú.llms.vn/phongthi)** bằng tài khoản game, khi giáo viên mở bài thi cho lớp;
+- xem pháo hoa trên khắp khuôn viên, 5 phút một màn.
 
 Chơi ngay trên trình duyệt, hoặc cài ứng dụng Android: **Xóm Ú** (nhẹ) hay **Xóm Ú 3D** (đồ hoạ Unreal Engine 5, thử nghiệm). Repo này chỉ chứa **bản phát hành** để dùng: link chơi, link tải và ghi chú cập nhật. Không có mã nguồn.
 
